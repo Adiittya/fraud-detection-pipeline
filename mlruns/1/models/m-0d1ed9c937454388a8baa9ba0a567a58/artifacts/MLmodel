@@ -1,0 +1,48 @@
+artifact_path: file:C:/Users/Mr.Hetal Hakani/Desktop/ML/fraud-detection-pipeline/mlruns/1/models/m-0d1ed9c937454388a8baa9ba0a567a58/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.14.3
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+is_signature_from_type_hint: false
+mlflow_version: 3.13.0
+model_id: m-0d1ed9c937454388a8baa9ba0a567a58
+model_size_bytes: 685668
+model_uuid: m-0d1ed9c937454388a8baa9ba0a567a58
+prompts: null
+run_id: 65d22adce531495081ea5dae48650b54
+signature:
+  inputs: '[{"type": "double", "name": "Time", "required": true}, {"type": "double",
+    "name": "V1", "required": true}, {"type": "double", "name": "V2", "required":
+    true}, {"type": "double", "name": "V3", "required": true}, {"type": "double",
+    "name": "V4", "required": true}, {"type": "double", "name": "V5", "required":
+    true}, {"type": "double", "name": "V6", "required": true}, {"type": "double",
+    "name": "V7", "required": true}, {"type": "double", "name": "V8", "required":
+    true}, {"type": "double", "name": "V9", "required": true}, {"type": "double",
+    "name": "V10", "required": true}, {"type": "double", "name": "V11", "required":
+    true}, {"type": "double", "name": "V12", "required": true}, {"type": "double",
+    "name": "V13", "required": true}, {"type": "double", "name": "V14", "required":
+    true}, {"type": "double", "name": "V15", "required": true}, {"type": "double",
+    "name": "V16", "required": true}, {"type": "double", "name": "V17", "required":
+    true}, {"type": "double", "name": "V18", "required": true}, {"type": "double",
+    "name": "V19", "required": true}, {"type": "double", "name": "V20", "required":
+    true}, {"type": "double", "name": "V21", "required": true}, {"type": "double",
+    "name": "V22", "required": true}, {"type": "double", "name": "V23", "required":
+    true}, {"type": "double", "name": "V24", "required": true}, {"type": "double",
+    "name": "V25", "required": true}, {"type": "double", "name": "V26", "required":
+    true}, {"type": "double", "name": "V27", "required": true}, {"type": "double",
+    "name": "V28", "required": true}, {"type": "double", "name": "Amount", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-06-03 06:14:49.786133'
